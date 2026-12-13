@@ -3,11 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rólunk — Suliinfo</title>
+<title>Rólam — Suli Központ</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 <style>
   .story {
     max-width: 720px;
@@ -32,7 +33,9 @@
 
   .about-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
+    max-width: 720px;
+    margin-inline: auto;
     gap: 32px;
     margin-bottom: 60px;
   }
@@ -146,13 +149,13 @@
   <div class="nav-inner">
     <a href="index.html" class="logo">
       <div class="logo-mark"></div>
-      Suliinfo
+      Suli Központ
     </a>
     <ul class="nav-links">
       <li><a href="szolgaltatasok.html">Szolgáltatások</a></li>
       <li><a href="folyamat.html">Folyamat</a></li>
-      <li><a href="munkaink.html">Munkáink</a></li>
-      <li><a href="rolunk.html" class="active">Rólunk</a></li>
+      <li><a href="munkaink.html">Munkáim</a></li>
+      <li><a href="rolunk.html" class="active">Rólam</a></li>
       <li><a href="gyik.html">GYIK</a></li>
     </ul>
     <a href="kapcsolat.html" class="nav-cta">Kapcsolat</a>
@@ -161,9 +164,9 @@
 
 <section class="page-header">
   <div class="container">
-    <div class="page-tag fade-in">Rólunk</div>
-    <h1 class="page-title fade-in delay-1">Ketten vagyunk, és <span class="highlight">szeretjük</span>, amit csinálunk.</h1>
-    <p class="page-sub fade-in delay-2">Egy fejlesztő és egy történész-informatikus tanár — két különböző fej, közös szenvedély a hasznos szoftverek iránt.</p>
+    <div class="page-tag fade-in">Rólam</div>
+    <h1 class="page-title fade-in delay-1">Tanítok és <span class="highlight">fejlesztek.</span></h1>
+    <p class="page-sub fade-in delay-2">Erdélyi Bence Endre vagyok, gimnáziumi történelem- és informatikatanár.</p>
   </div>
 </section>
 
@@ -171,28 +174,16 @@
   <div class="container">
 
     <div class="story">
-      <p>A Suliinfo onnan született, hogy láttunk egy egyszerű mintázatot: az iskoláknak és kisebb cégeknek rengeteg ismétlődő, manuális munka jut, amit egy jól megírt kis program perceken belül elintézhetne. Csak senki nem épít nekik ilyet — vagy ha igen, túl drágán, túl bonyolultan.</p>
-      <p>Mi pont ezt a rést szerettük volna betölteni: érthető, használható, emberi méretű szoftvereket készíteni azoknak, akiknek erre tényleg szükségük van.</p>
+      <p>A Suli Központtal az iskolai adminisztrációt szeretném egyszerűbbé tenni. Ha ugyanazokat az adatokat több helyre kell beírni, érdemes a kitöltést automatizálni.</p>
+      <p>Iskoláknak és kisebb cégeknek is készítek programokat. Először azt nézem meg, melyik feladat viszi el a legtöbb időt, és hogyan lehetne egyszerűsíteni.</p>
     </div>
 
     <div class="about-grid">
       <div class="person-card">
-        <div class="avatar">PB</div>
-        <h3>Prostyák Bence Márk</h3>
-        <div class="person-role">Fejlesztő · Társalapító</div>
-        <p class="person-bio">Mérnökinformatikus hallgatóként és gimnáziumi informatika tanárként <em>egyszerre két oldaláról</em> látom a technológiát: építem és tanítom is. Ez az, ami szerintem a Suliinfo erőssége — nemcsak megírjuk a kódot, hanem értjük is, hogy a végén kinek a kezében fog működni. A jó szoftver számomra ott kezdődik, ahol a felhasználó már nem érzi, hogy szoftvert használ.</p>
-        <div class="person-tags">
-          <span class="person-tag">Mérnökinformatikus</span>
-          <span class="person-tag">Informatika tanár</span>
-          <span class="person-tag">Fejlesztés</span>
-        </div>
-      </div>
-
-      <div class="person-card">
         <div class="avatar">EB</div>
         <h3>Erdélyi Bence Endre</h3>
-        <div class="person-role">Történész-informatikus · Társalapító</div>
-        <p class="person-bio">Egy gimnáziumban tanítok történelmet és informatikát, így <em>első kézből látom</em>, mire van szükségük az iskoláknak. Ez a kettősség — az oktatás és a technológia — adja a Suliinfo lényegét: olyan eszközöket építünk, amelyeket mi magunk is szívesen használnánk a tanári asztal mögött.</p>
+        <div class="person-role">Tanár és fejlesztő</div>
+        <p class="person-bio">A tanteremből <em>első kézből látom</em>, mi segíti a kollégáimat. Olyan eszközöket készítek, amelyeket magam is szívesen használok két tanóra között.</p>
         <div class="person-tags">
           <span class="person-tag">Oktatás</span>
           <span class="person-tag">Iskolai környezet</span>
@@ -202,8 +193,8 @@
     </div>
 
     <div class="values-section">
-      <div class="page-tag" style="text-align:center; display:block;">Értékeink</div>
-      <h2 class="section-title" style="text-align:center; margin: 16px auto 0; font-family: 'Fraunces', serif; font-size: clamp(28px, 4vw, 42px); font-weight: 900; line-height: 1.05; letter-spacing: -0.02em;">Amiben hiszünk.</h2>
+      <div class="page-tag" style="text-align:center; display:block;">Értékeim</div>
+      <h2 class="section-title" style="text-align:center; margin: 16px auto 0; font-family: 'Fraunces', serif; font-size: clamp(28px, 4vw, 42px); font-weight: 900; line-height: 1.05; letter-spacing: -0.02em;">Amiben hiszek.</h2>
 
       <div class="values-grid">
         <div class="value-card">
@@ -214,17 +205,17 @@
         <div class="value-card">
           <div class="value-emoji">🤝</div>
           <h4>Partnerség</h4>
-          <p>Nem szállítók vagyunk, hanem együttműködő társak. A te sikered a mi sikerünk is.</p>
+          <p>Veled együtt alakítom ki a megoldást. A fejlesztés közben is számítok a visszajelzéseidre.</p>
         </div>
         <div class="value-card">
           <div class="value-emoji">📚</div>
           <h4>Tanulás</h4>
-          <p>Minden projekt új. Folyamatosan tanulunk, hogy jobbat építhessünk a következőnek.</p>
+          <p>Minden projektből tanulok, és a tapasztalataimat a következő fejlesztésben is hasznosítom.</p>
         </div>
         <div class="value-card">
           <div class="value-emoji">⏰</div>
           <h4>Tisztelet az időddel</h4>
-          <p>Pontosan, határidőre, kiszámíthatóan. Az időd ugyanolyan értékes, mint a miénk.</p>
+          <p>Pontosan, határidőre, kiszámíthatóan. Az időd ugyanolyan értékes, mint az enyém.</p>
         </div>
       </div>
     </div>
@@ -238,7 +229,7 @@
       <h2>Ismerkedjünk meg jobban.</h2>
       <p>Egy email, egy beszélgetés — nem kötelező, hogy projekt legyen belőle. Sokszor a legjobb dolgok ott kezdődtek, hogy „csak beszélgessünk".</p>
       <a href="kapcsolat.html" class="email-button">
-        ✉️ Írj nekünk
+        ✉️ Írj nekem
       </a>
     </div>
   </div>
@@ -248,13 +239,13 @@
   <div>
     <a href="szolgaltatasok.html">Szolgáltatások</a> ·
     <a href="folyamat.html">Folyamat</a> ·
-    <a href="munkaink.html">Munkáink</a> ·
-    <a href="rolunk.html">Rólunk</a> ·
+    <a href="munkaink.html">Munkáim</a> ·
+    <a href="rolunk.html">Rólam</a> ·
     <a href="gyik.html">GYIK</a> ·
     <a href="kapcsolat.html">Kapcsolat</a>
   </div>
   <div style="margin-top: 16px;">
-    Készült <span class="heart">♥</span>-tel a Suliinfo csapatától · &copy; 2026
+    Készült <span class="heart">♥</span>-tel · Suli Központ · &copy; 2026
   </div>
 </footer>
 

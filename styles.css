@@ -310,3 +310,7 @@ footer a:hover { color: var(--coral); }
 @keyframes fadeUp {
   to { opacity: 1; transform: translateY(0); }
 }
+
+.logo { white-space: nowrap; }
+@media (max-width: 960px) { .nav-links { display: none; } }
+@media (max-width: 480px) { .logo { font-size: 19px; } .logo-mark { transform: scale(.8) rotate(-6deg); } .nav-cta { padding: 9px 12px; font-size: 14px; } }
