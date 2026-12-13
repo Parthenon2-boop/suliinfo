@@ -290,7 +290,6 @@ footer {
   color: var(--ink-soft);
   font-size: 14px;
 }
-footer .heart { color: var(--coral); }
 footer a {
   color: var(--ink-soft);
   text-decoration: none;
